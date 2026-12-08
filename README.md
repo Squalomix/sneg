@@ -41,9 +41,10 @@ annotation itself, so that each change can be traced to its basis.
 | *Monodelphis domestica* (gray short-tailed opossum) | [NIG26Dec](monodelphis_domestica/NIG26Dec/) | NCBI RS_2026_06 on mMonDom1.pri | 34,955 genes, 78,857 transcripts; BUSCO C:95.9% |
 
 Each edition directory contains a public GFF3, an internal GFF3 with
-per-row provenance, protein/CDS/transcript FASTA files, a GTF
-conversion, and release documentation. See the README in each
-directory for details.
+per-row provenance, and a GTF conversion, together with a README.
+Sequence FASTA files are not distributed here, to keep the repository
+small; they can be derived from the GFF3 and the assembly sequence.
+See the README in each directory for details.
 
 ## Licence and credit
 
