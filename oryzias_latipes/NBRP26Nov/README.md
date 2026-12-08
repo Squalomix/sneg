@@ -6,15 +6,15 @@ The edition contains 40,785 loci (40,371 genes and 414 pseudogenes), including 2
 
 ## Files
 
-- `Olatipes_Hd-rR_3.1-NBRP26Nov.gff3.gz` — public edition GFF3
-- `Olatipes_Hd-rR_3.1-NBRP26Nov_internal.gff3.gz` — internal edition GFF3 with per-row provenance
-- `Olatipes_Hd-rR_3.1-NBRP26Nov.gtf.gz` — GTF conversion (gene_biotype attribute not retained)
+The complete file set of this edition — public and internal GFF3,
+GTF, protein/CDS/transcript sequences, polyadenylation-signal
+tracks, adoption/rename tables and the full curation report — is
+released at figshare:
 
-Protein, CDS and transcript sequences, polyadenylation-signal tracks,
-adoption/rename tables and the full curation report are not stored in
-this repository for capacity reasons; sequences can be derived from
-the GFF3 and the assembly sequence. The complete file set is archived
-at figshare, DOI 10.6084/m9.figshare.35159998.
+**https://doi.org/10.6084/m9.figshare.35159998**
+
+This folder holds only this README, so that the edition is released
+in a single place.
 
 ## Notes
 
