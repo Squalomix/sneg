@@ -38,7 +38,6 @@ annotation itself, so that each change can be traced to its basis.
 | Species | Edition | Base annotation | Contents |
 |---|---|---|---|
 | *Oryzias latipes* (medaka, Hd-rR) | [NBRP26Nov](oryzias_latipes/NBRP26Nov/) | NCBI RS_2026_01 on Olatipes_Hd-rR_3.1 | 40,785 loci; BUSCO C:99.5% |
-| *Monodelphis domestica* (gray short-tailed opossum) | [NIG26Dec](monodelphis_domestica/NIG26Dec/) | NCBI RS_2026_06 on mMonDom1.pri | 34,955 genes, 78,857 transcripts; BUSCO C:95.9% |
 
 Each edition directory contains a public GFF3, an internal GFF3 with
 per-row provenance, and a GTF conversion, together with a README.
