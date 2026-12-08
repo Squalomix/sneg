@@ -8,14 +8,13 @@ The edition contains 40,785 loci (40,371 genes and 414 pseudogenes), including 2
 
 - `Olatipes_Hd-rR_3.1-NBRP26Nov.gff3.gz` — public edition GFF3
 - `Olatipes_Hd-rR_3.1-NBRP26Nov_internal.gff3.gz` — internal edition GFF3 with per-row provenance
-- `Olatipes_Hd-rR_3.1-NBRP26Nov_proteins.faa.gz` — proteins of all transcripts (transl_except-aware; selenocysteine = U)
-- `Olatipes_Hd-rR_3.1-NBRP26Nov_cds.fna.gz` — CDS sequences
-- `Olatipes_Hd-rR_3.1-NBRP26Nov_transcripts.fna.gz` — transcript sequences
 - `Olatipes_Hd-rR_3.1-NBRP26Nov.gtf.gz` — GTF conversion (gene_biotype attribute not retained)
-- `ensembl_adoptions_2026-11-29.tsv` — evidence for the 35 adopted Ensembl-only loci
-- `renames_2026-11-29.tsv` — old/new names for the 844 renamed genes
-- `pas_sites_Hd-rR_3.1.bed.gz`, `pas_sites_variants_Hd-rR_3.1.bed.gz` — polyadenylation-signal tracks used for 3′ end arbitration
-- `complete_report_2026-11-29.pdf` — full report of all curation procedures (in Japanese)
+
+Protein, CDS and transcript sequences, polyadenylation-signal tracks,
+adoption/rename tables and the full curation report are not stored in
+this repository for capacity reasons; sequences can be derived from
+the GFF3 and the assembly sequence. The complete file set is archived
+at figshare, DOI 10.6084/m9.figshare.35159998.
 
 ## Notes
 
